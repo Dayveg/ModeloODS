@@ -98,7 +98,7 @@ cd MicroProyecto02
 pip install -r requirements.txt
 
 # Descargar recursos de NLTK
-python -c "import nltk; nltk.download('punkt_tab'); nltk.download('stopwords')"
+python -c "import nltk; nltk.download('punkt'); nltk.download('stopwords')"
 ```
 
 ### Requirements.txt
@@ -302,7 +302,7 @@ Este proyecto está bajo la Licencia MIT - ver el archivo [LICENSE](LICENSE) par
 
 ## 👥 Autores
 
-- **[Dayana Vega Medina* - *Desarrollo Principal* - [@Dayveg](https://github.com/Dayveg)
+- **[Dayana Vega Medina]** - *Desarrollo Principal* - [@Dayveg](https://github.com/Dayveg)
 
 ## 🙏 Agradecimientos
 
