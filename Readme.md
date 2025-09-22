@@ -298,7 +298,21 @@ GaussianNB()     # ✅ Compatible (asume distribución normal)
 
 ## 📄 Licencia
 
-Este proyecto está bajo la Licencia MIT - ver el archivo [LICENSE](LICENSE) para más detalles.
+Este repositorio contiene **código** y **documentación**, cada uno con su propia licencia:
+
+- **Código (`/src`)**: Licenciado bajo [MIT License](LICENSE_CODE.txt).  
+  Esto permite usar, modificar y distribuir el software libremente, incluso con fines comerciales, siempre dando crédito a la autora.
+
+- **Documentación y material académico (`/docs`)**: Licenciado bajo 
+  [Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional](LICENSE_DOCS.txt).  
+  Esto significa que puedes compartir y adaptar el contenido siempre que:
+  1. Des crédito a la autora (Dayana Vega Medina).  
+  2. No lo uses con fines comerciales.  
+  3. Distribuyas las obras derivadas bajo la misma licencia.
+
+
+   **Datos (`/data`)**: Licencia [CC BY-NC-SA 4.0 Internacional](LICENSE_DATA.txt) – estos datos provienen de fuentes públicas y han sido modificados por la Universidad de los Andes.  
+  Debes dar crédito a la fuente original y a la universidad. No se permite su uso comercial.
 
 ## 👥 Autores
 
@@ -309,6 +323,7 @@ Este proyecto está bajo la Licencia MIT - ver el archivo [LICENSE](LICENSE) par
 - **Naciones Unidas** por el marco de los Objetivos de Desarrollo Sostenible
 - **NLTK Community** por las herramientas de procesamiento de lenguaje natural
 - **Scikit-learn** por las implementaciones de machine learning
+- **spaCy** por su biblioteca de procesamiento de lenguaje natural
 - **Comunidad de Python** por el ecosistema de ciencia de datos
 
 ## 📞 Soporte
