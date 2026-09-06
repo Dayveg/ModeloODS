@@ -1,0 +1,11 @@
+{
+  "timestamp": "20250921_233732",
+  "f1_macro_test": 0.738179365559728,
+  "accuracy_test": 0.7862318840579711,
+  "f1_weighted_test": 0.7734084413083911,
+  "vocab_size": 5000,
+  "n_components_svd": 1500,
+  "varianza_explicada": 0.7976602106316815,
+  "confianza_media": 0.3259290890269151,
+  "casos_baja_confianza_pct": 47.61904761904761
+}

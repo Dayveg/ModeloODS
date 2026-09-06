@@ -1,0 +1,13 @@
+# Binarios de modelos y pipelines
+*.joblib
+*.pkl
+*.pickle
+
+# Entornos virtuales y cache de Python
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.env
+venv/
+.venv/
